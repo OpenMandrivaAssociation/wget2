@@ -9,10 +9,10 @@
 Summary:	A utility for retrieving files using the HTTP or FTP protocols
 Name:		wget2
 Version:	2.3.0
-Release:	1
+Release:	2
 Group:		Networking/WWW
 License:	GPLv3
-URL:		https://www.gnu.org/directory/GNU/wget.html
+URL:		https://gitlab.com/gnuwget/wget2
 Source0:	https://ftp.gnu.org/pub/gnu/wget/%{name}-%{version}.tar.lz
 
 BuildRequires:	automake
